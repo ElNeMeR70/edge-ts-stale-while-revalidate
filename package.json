@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/edge-ts-stale-while-revalidate",
+  "version": "1.0.0",
+  "description": "RFC 5861 Cache-Control header builder and weak/strong ETag conditional matcher.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
